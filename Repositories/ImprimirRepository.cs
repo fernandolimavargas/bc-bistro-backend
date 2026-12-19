@@ -25,10 +25,13 @@ public class ImprimirRepository : ConexaoDapper
                 c.produto,
                 c.valor_calculado as ValorCalculado, 
                 v.total,
-                v.observacao
+                v.observacao,
+                p.categoria
             from vendas v
             inner join comandas c
                 on c.id_venda = v.id
+            inner join produtos p
+                on c.produto = p.nome
             where v.id = @idVenda";
 
         using var connection = CreateConnection(); 

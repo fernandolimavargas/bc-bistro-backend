@@ -13,4 +13,6 @@ public class ReimpressaoDTO
     public decimal Total { get; set; }
 
     public string? Observacao {get;set;}
+
+    public int IdCategoria {get;set;}
 }
