@@ -26,7 +26,7 @@ public class ImprimirRepository : ConexaoDapper
                 c.valor_calculado as ValorCalculado, 
                 v.total,
                 v.observacao,
-                p.categoria
+                p.categoria as Idcategoria
             from vendas v
             inner join comandas c
                 on c.id_venda = v.id
